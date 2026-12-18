@@ -3,8 +3,8 @@ import { defineUserConfig } from "vuepress"
 import theme from "./theme.js"
 
 export default defineUserConfig({
-    // 站点根路径。GitHub Pages 部署在 /notes/ 子路径下时，
-    // 由构建环境变量 DOCS_BASE 传入；本地构建保持 "/"
+    // 站点根路径。绑定自定义域名后 GitHub Pages 从根路径提供站点；
+    // 仍可由构建环境变量 DOCS_BASE 传入其他路径，本地构建保持 "/").
     base: process.env.DOCS_BASE || "/",
 
     // vuepress v2 rc 起 bundler 不再内置，需要显式声明
@@ -27,8 +27,8 @@ export default defineUserConfig({
         // },
         "/": {
             lang: "zh-CN",
-            title: "赵恒盛的笔记",
-            description: "xxxxxxxxxx",
+            title: "赵恒盛的个人站点",
+            description: "记录技术、阅读与思考。",
         },
     },
 

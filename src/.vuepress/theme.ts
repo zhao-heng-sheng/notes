@@ -4,8 +4,8 @@ import { zhSidebar } from "./sidebar/index.js"
 
 export default hopeTheme({
     // 站点主域名（不含路径）。用于 canonical / og:url / RSS / sitemap。
-    // GitHub Pages 构建时由 DOCS_HOSTNAME 传入，本地构建仍指向自己的服务器。
-    hostname: process.env.DOCS_HOSTNAME || "http://note.zhaohs.cn/",
+    // GitHub Pages 构建时由 DOCS_HOSTNAME 传入，本地构建使用正式主域名。
+    hostname: process.env.DOCS_HOSTNAME || "https://zhaohs.cn/",
     author: {
         name: "赵恒盛",
         url: "https://mrhope.site",
@@ -69,8 +69,7 @@ export default hopeTheme({
             displayFooter: true,
 
             blog: {
-                description: "xxxxxxxxxx",
-                intro: "/intro.html",
+                description: "记录技术、阅读与思考。",
             },
 
             // page meta

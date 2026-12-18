@@ -1,6 +1,6 @@
 # 基础镜像
-# vuepress-theme-hope v2 与 vuepress v2 rc 要求 node >= 20.19
-FROM node:22-alpine
+# VuePress 2.0.0-rc.33 要求 Node.js >= 22.22.0
+FROM node:24-alpine
 
 # 启用 pnpm，版本由 package.json 的 packageManager 字段决定
 ENV COREPACK_ENABLE_DOWNLOAD_PROMPT=0
