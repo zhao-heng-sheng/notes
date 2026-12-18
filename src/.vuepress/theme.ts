@@ -65,7 +65,7 @@ export default hopeTheme({
             sidebar: zhSidebar,
             navbarLayout: { start: ["Brand", "Search"], center: [], end: ["Links", "Language", "Outlook", "Repo"] },
             // footer: '<a href="https://beian.miit.gov.cn/" target="_blank">豫ICP备18021175号</a>',
-            copyright: '<a href="https://beian.miit.gov.cn/" target="_blank">豫ICP备18021175号</a> | Copyright © 2023 赵恒盛',
+            copyright: '<a href="https://beian.miit.gov.cn/" target="_blank">豫ICP备18021175号</a> | Copyright © 2018-2027 赵恒盛',
             displayFooter: true,
 
             blog: {
